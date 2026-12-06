@@ -1,0 +1,17 @@
+.columns {
+    margin-bottom: 3rem;
+}
+
+.columns .image {
+    height: 300px;
+    overflow: hidden;
+}
+
+.columns .image img {
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+
+}

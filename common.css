@@ -15,3 +15,46 @@
     border-radius: 8px;
 
 }
+
+/* Force navbar to remain visible at every screen width */
+.navbar-menu {
+    display: flex !important;
+    flex-grow: 1;
+    flex-shrink: 0;
+    box-shadow: none !important;
+    padding: 0;
+}
+
+.navbar-start {
+    display: flex;
+    align-items: center;
+}
+
+/* Override Bulma's mobile navbar behavior */
+@media screen and (max-width: 1023px) {
+    .navbar-menu {
+        display: flex !important;
+    }
+
+    .navbar-start {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar {
+        display: flex;
+        align-items: center;
+        overflow-x: auto;
+    }
+}
+
+/* Prevent individual links from shrinking */
+.navbar-item {
+    flex-shrink: 0;
+}
